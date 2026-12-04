@@ -910,7 +910,7 @@
         "uuid": "1a564276-6752-45b4-a33a-f4bcbe787514"
       }
     ],
-    "used_designators": "D1-8,#PWR1-40,S1-4,C1-4,H1-7,N1,R1-21",
+    "used_designators": "D1,D5,#PWR1,#PWR4,#PWR8-9,#PWR12,#PWR15",
     "variants": []
   },
   "sheets": [
@@ -925,6 +925,14 @@
     [
       "429287a6-50e8-4fcb-8637-f3195f29008d",
       "Program Counter"
+    ],
+    [
+      "e18813a4-6e2c-4754-b60e-f3db9d3e1c3a",
+      "A register"
+    ],
+    [
+      "4e5f7004-d609-4c41-b9fd-2a3fc0741130",
+      "B register"
     ]
   ],
   "text_variables": {},
