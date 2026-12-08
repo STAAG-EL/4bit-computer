@@ -5094,7 +5094,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "20f2b1ea-02ca-45c3-b830-aafbb210b1ec")
-		(property "Reference" "#PWR036"
+		(property "Reference" "#PWR032"
 			(at 279.4 155.702 0)
 			(hide yes)
 			(show_name no)
@@ -5154,7 +5154,7 @@
 		(instances
 			(project "4bit-computer"
 				(path "/1a564276-6752-45b4-a33a-f4bcbe787514/429287a6-50e8-4fcb-8637-f3195f29008d"
-					(reference "#PWR036")
+					(reference "#PWR032")
 					(unit 1)
 				)
 			)
@@ -5172,7 +5172,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2466b827-eed4-4c86-96d8-8f8fcd8a4149")
-		(property "Reference" "#PWR028"
+		(property "Reference" "#PWR024"
 			(at 69.85 103.632 0)
 			(hide yes)
 			(show_name no)
@@ -5232,7 +5232,7 @@
 		(instances
 			(project "4bit-computer"
 				(path "/1a564276-6752-45b4-a33a-f4bcbe787514/429287a6-50e8-4fcb-8637-f3195f29008d"
-					(reference "#PWR028")
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -5250,7 +5250,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "29a394e8-fc44-466a-9ae8-e2c8d924e050")
-		(property "Reference" "#PWR037"
+		(property "Reference" "#PWR017"
 			(at 187.96 33.528 0)
 			(hide yes)
 			(show_name no)
@@ -5310,7 +5310,7 @@
 		(instances
 			(project "4bit-computer"
 				(path "/1a564276-6752-45b4-a33a-f4bcbe787514/429287a6-50e8-4fcb-8637-f3195f29008d"
-					(reference "#PWR037")
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -5486,7 +5486,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "392f6fa1-62d4-47f9-8d8a-3e52f3e5c6bc")
-		(property "Reference" "#PWR033"
+		(property "Reference" "#PWR030"
 			(at 196.85 112.522 0)
 			(hide yes)
 			(show_name no)
@@ -5546,7 +5546,7 @@
 		(instances
 			(project "4bit-computer"
 				(path "/1a564276-6752-45b4-a33a-f4bcbe787514/429287a6-50e8-4fcb-8637-f3195f29008d"
-					(reference "#PWR033")
+					(reference "#PWR030")
 					(unit 1)
 				)
 			)
@@ -5564,7 +5564,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3aff6889-3992-4496-9030-4e5967d3cee6")
-		(property "Reference" "#PWR035"
+		(property "Reference" "#PWR019"
 			(at 241.3 33.528 0)
 			(hide yes)
 			(show_name no)
@@ -5624,7 +5624,7 @@
 		(instances
 			(project "4bit-computer"
 				(path "/1a564276-6752-45b4-a33a-f4bcbe787514/429287a6-50e8-4fcb-8637-f3195f29008d"
-					(reference "#PWR035")
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -5642,7 +5642,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "41d513f3-3eca-4a11-939e-539b50284eea")
-		(property "Reference" "D8"
+		(property "Reference" "D6"
 			(at 246.38 42.545 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -5746,7 +5746,7 @@
 		(instances
 			(project "4bit-computer"
 				(path "/1a564276-6752-45b4-a33a-f4bcbe787514/429287a6-50e8-4fcb-8637-f3195f29008d"
-					(reference "D8")
+					(reference "D6")
 					(unit 1)
 				)
 			)
@@ -5763,7 +5763,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4874ee8c-5808-4eee-a2be-ed2244f85790")
-		(property "Reference" "D7"
+		(property "Reference" "D5"
 			(at 177.8 87.63 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -5894,7 +5894,7 @@
 		(instances
 			(project "4bit-computer"
 				(path "/1a564276-6752-45b4-a33a-f4bcbe787514/429287a6-50e8-4fcb-8637-f3195f29008d"
-					(reference "D7")
+					(reference "D5")
 					(unit 7)
 				)
 			)
@@ -6071,7 +6071,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "50e3c04f-5626-4c73-b0e5-3bc3a87ffc35")
-		(property "Reference" "#PWR031"
+		(property "Reference" "#PWR028"
 			(at 153.67 112.522 0)
 			(hide yes)
 			(show_name no)
@@ -6131,7 +6131,7 @@
 		(instances
 			(project "4bit-computer"
 				(path "/1a564276-6752-45b4-a33a-f4bcbe787514/429287a6-50e8-4fcb-8637-f3195f29008d"
-					(reference "#PWR031")
+					(reference "#PWR028")
 					(unit 1)
 				)
 			)
@@ -6149,7 +6149,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "514f9666-1c0c-4994-9168-220ca23eff4f")
-		(property "Reference" "#PWR039"
+		(property "Reference" "#PWR018"
 			(at 222.25 33.528 0)
 			(hide yes)
 			(show_name no)
@@ -6209,7 +6209,7 @@
 		(instances
 			(project "4bit-computer"
 				(path "/1a564276-6752-45b4-a33a-f4bcbe787514/429287a6-50e8-4fcb-8637-f3195f29008d"
-					(reference "#PWR039")
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -6385,7 +6385,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "59b51f00-87c6-4023-b066-28a80778246a")
-		(property "Reference" "SW2"
+		(property "Reference" "S7"
 			(at 219.71 135.8899 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6467,7 +6467,7 @@
 		(instances
 			(project "4bit-computer"
 				(path "/1a564276-6752-45b4-a33a-f4bcbe787514/429287a6-50e8-4fcb-8637-f3195f29008d"
-					(reference "SW2")
+					(reference "S7")
 					(unit 1)
 				)
 			)
@@ -6485,7 +6485,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "65ead1d0-11d6-4843-9582-04d6a88fa6ef")
-		(property "Reference" "#PWR027"
+		(property "Reference" "#PWR023"
 			(at 173.99 80.518 0)
 			(hide yes)
 			(show_name no)
@@ -6545,7 +6545,7 @@
 		(instances
 			(project "4bit-computer"
 				(path "/1a564276-6752-45b4-a33a-f4bcbe787514/429287a6-50e8-4fcb-8637-f3195f29008d"
-					(reference "#PWR027")
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -6720,7 +6720,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6f76325c-f65c-4a93-bd18-f0caa1f0977d")
-		(property "Reference" "#PWR032"
+		(property "Reference" "#PWR029"
 			(at 173.99 112.522 0)
 			(hide yes)
 			(show_name no)
@@ -6780,7 +6780,7 @@
 		(instances
 			(project "4bit-computer"
 				(path "/1a564276-6752-45b4-a33a-f4bcbe787514/429287a6-50e8-4fcb-8637-f3195f29008d"
-					(reference "#PWR032")
+					(reference "#PWR029")
 					(unit 1)
 				)
 			)
@@ -6799,7 +6799,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7818aa5b-a5fa-4f9c-9486-b5b60b2d12e8")
-		(property "Reference" "#PWR038"
+		(property "Reference" "#PWR031"
 			(at 279.4 107.188 0)
 			(hide yes)
 			(show_name no)
@@ -6859,7 +6859,7 @@
 		(instances
 			(project "4bit-computer"
 				(path "/1a564276-6752-45b4-a33a-f4bcbe787514/429287a6-50e8-4fcb-8637-f3195f29008d"
-					(reference "#PWR038")
+					(reference "#PWR031")
 					(unit 1)
 				)
 			)
@@ -7038,7 +7038,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8bc83c0d-3800-487a-85a5-196109042488")
-		(property "Reference" "S4"
+		(property "Reference" "S6"
 			(at 134.62 96.5199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7179,7 +7179,7 @@
 		(instances
 			(project "4bit-computer"
 				(path "/1a564276-6752-45b4-a33a-f4bcbe787514/429287a6-50e8-4fcb-8637-f3195f29008d"
-					(reference "S4")
+					(reference "S6")
 					(unit 1)
 				)
 			)
@@ -7196,7 +7196,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8d46eff5-e24e-4203-837d-d4a561d52e9e")
-		(property "Reference" "#PWR025"
+		(property "Reference" "#PWR021"
 			(at 101.6 62.992 0)
 			(hide yes)
 			(show_name no)
@@ -7256,7 +7256,7 @@
 		(instances
 			(project "4bit-computer"
 				(path "/1a564276-6752-45b4-a33a-f4bcbe787514/429287a6-50e8-4fcb-8637-f3195f29008d"
-					(reference "#PWR025")
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -7448,7 +7448,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9d1c7061-3e45-4cbd-b39f-cc5f0ebf8075")
-		(property "Reference" "#PWR029"
+		(property "Reference" "#PWR025"
 			(at 114.3 103.632 0)
 			(hide yes)
 			(show_name no)
@@ -7508,7 +7508,7 @@
 		(instances
 			(project "4bit-computer"
 				(path "/1a564276-6752-45b4-a33a-f4bcbe787514/429287a6-50e8-4fcb-8637-f3195f29008d"
-					(reference "#PWR029")
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -7684,7 +7684,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a16ebf02-9a98-480e-8d09-0eea5d6274e7")
-		(property "Reference" "#PWR024"
+		(property "Reference" "#PWR016"
 			(at 95.25 30.988 0)
 			(hide yes)
 			(show_name no)
@@ -7744,7 +7744,7 @@
 		(instances
 			(project "4bit-computer"
 				(path "/1a564276-6752-45b4-a33a-f4bcbe787514/429287a6-50e8-4fcb-8637-f3195f29008d"
-					(reference "#PWR024")
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -7762,7 +7762,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a69c6f21-c6a5-4e22-8fee-c2de64eda71b")
-		(property "Reference" "#PWR030"
+		(property "Reference" "#PWR027"
 			(at 133.35 112.522 0)
 			(hide yes)
 			(show_name no)
@@ -7822,7 +7822,7 @@
 		(instances
 			(project "4bit-computer"
 				(path "/1a564276-6752-45b4-a33a-f4bcbe787514/429287a6-50e8-4fcb-8637-f3195f29008d"
-					(reference "#PWR030")
+					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -7996,7 +7996,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b5ebf082-3e24-4e23-a4a9-5459077e599a")
-		(property "Reference" "#PWR023"
+		(property "Reference" "#PWR015"
 			(at 50.8 30.988 0)
 			(hide yes)
 			(show_name no)
@@ -8056,7 +8056,7 @@
 		(instances
 			(project "4bit-computer"
 				(path "/1a564276-6752-45b4-a33a-f4bcbe787514/429287a6-50e8-4fcb-8637-f3195f29008d"
-					(reference "#PWR023")
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
@@ -8551,7 +8551,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c6af6a3d-bf9f-47ba-bd6a-10b034cfa15d")
-		(property "Reference" "S3"
+		(property "Reference" "S5"
 			(at 161.29 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8649,7 +8649,7 @@
 		(instances
 			(project "4bit-computer"
 				(path "/1a564276-6752-45b4-a33a-f4bcbe787514/429287a6-50e8-4fcb-8637-f3195f29008d"
-					(reference "S3")
+					(reference "S5")
 					(unit 1)
 				)
 			)
@@ -8667,7 +8667,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c78e6a50-815d-401e-9af5-ab33b260bb62")
-		(property "Reference" "SW1"
+		(property "Reference" "S4"
 			(at 195.58 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8732,7 +8732,7 @@
 		(instances
 			(project "4bit-computer"
 				(path "/1a564276-6752-45b4-a33a-f4bcbe787514/429287a6-50e8-4fcb-8637-f3195f29008d"
-					(reference "SW1")
+					(reference "S4")
 					(unit 1)
 				)
 			)
@@ -8749,7 +8749,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c9b26166-5487-4744-b674-3b215430170d")
-		(property "Reference" "#PWR040"
+		(property "Reference" "#PWR020"
 			(at 187.96 55.372 0)
 			(hide yes)
 			(show_name no)
@@ -8809,7 +8809,7 @@
 		(instances
 			(project "4bit-computer"
 				(path "/1a564276-6752-45b4-a33a-f4bcbe787514/429287a6-50e8-4fcb-8637-f3195f29008d"
-					(reference "#PWR040")
+					(reference "#PWR020")
 					(unit 1)
 				)
 			)
@@ -9460,7 +9460,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e9d13de7-c1d3-428f-a8b7-6ce7b2c6447b")
-		(property "Reference" "#PWR026"
+		(property "Reference" "#PWR022"
 			(at 133.35 56.388 0)
 			(hide yes)
 			(show_name no)
@@ -9520,7 +9520,7 @@
 		(instances
 			(project "4bit-computer"
 				(path "/1a564276-6752-45b4-a33a-f4bcbe787514/429287a6-50e8-4fcb-8637-f3195f29008d"
-					(reference "#PWR026")
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -9537,7 +9537,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ecebda81-f232-4a95-b398-23be1b435a84")
-		(property "Reference" "#PWR034"
+		(property "Reference" "#PWR026"
 			(at 241.3 109.982 0)
 			(hide yes)
 			(show_name no)
@@ -9597,7 +9597,7 @@
 		(instances
 			(project "4bit-computer"
 				(path "/1a564276-6752-45b4-a33a-f4bcbe787514/429287a6-50e8-4fcb-8637-f3195f29008d"
-					(reference "#PWR034")
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)
@@ -9615,7 +9615,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "efd84e12-8a52-41f2-aec8-ae330823a2b5")
-		(property "Reference" "D7"
+		(property "Reference" "D5"
 			(at 179.07 63.5 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -9746,7 +9746,7 @@
 		(instances
 			(project "4bit-computer"
 				(path "/1a564276-6752-45b4-a33a-f4bcbe787514/429287a6-50e8-4fcb-8637-f3195f29008d"
-					(reference "D7")
+					(reference "D5")
 					(unit 1)
 				)
 			)
