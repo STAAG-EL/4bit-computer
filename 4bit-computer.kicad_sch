@@ -5579,6 +5579,46 @@
 				(justify left top)
 			)
 		)
+		(pin "PC_0" output
+			(at 88.9 34.29 0)
+			(uuid "c3605b0a-adab-4c8a-8244-7adaba609d54")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PC_1" output
+			(at 88.9 36.83 0)
+			(uuid "4e79a053-6c9c-49bb-ac8e-4c4eef1cebd6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PC_2" output
+			(at 88.9 39.37 0)
+			(uuid "490931ed-7d29-4f12-b007-b300657fbc2f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PC_3" output
+			(at 88.9 41.91 0)
+			(uuid "ced135ac-6485-49ad-918d-4a8977cf84a4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(instances
 			(project "4bit-computer"
 				(path "/1a564276-6752-45b4-a33a-f4bcbe787514"
