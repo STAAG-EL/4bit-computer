@@ -2994,16 +2994,6 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 73.66) (xy 146.05 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "660fe531-a5cb-46bc-99d3-e4f76b7ef497")
-	)
-	(wire
-		(pts
 			(xy 149.86 125.73) (xy 156.21 125.73)
 		)
 		(stroke
@@ -3534,6 +3524,16 @@
 	)
 	(wire
 		(pts
+			(xy 147.32 73.66) (xy 143.51 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec281631-6a22-4228-91e0-fdb1cc186f70")
+	)
+	(wire
+		(pts
 			(xy 71.12 54.61) (xy 39.37 54.61)
 		)
 		(stroke
@@ -3724,8 +3724,8 @@
 		(uuid "7d3bdb3b-818c-4edf-a366-f0350cd7065d")
 	)
 	(hierarchical_label "Cout"
-		(shape input)
-		(at 146.05 73.66 0)
+		(shape output)
+		(at 147.32 73.66 0)
 		(effects
 			(font
 				(size 1.27 1.27)

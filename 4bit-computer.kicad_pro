@@ -891,6 +891,14 @@
       "version": 1
     },
     "net_format_name": "",
+    "ngspice": {
+      "fix_include_paths": true,
+      "meta": {
+        "version": 0
+      },
+      "model_mode": 4,
+      "workbook_filename": ""
+    },
     "page_layout_descr_file": "${KICAD_USER_TEMPLATE_DIR}/HTL-Rahmen.kicad_wks",
     "plot_directory": "Doku/",
     "reuse_designators": true,

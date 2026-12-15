@@ -5483,7 +5483,7 @@
 				(justify left)
 			)
 		)
-		(pin "Cout" input
+		(pin "Cout" output
 			(at 190.5 92.71 0)
 			(uuid "8b3e1d93-1138-45f3-98d4-ae1dd1a2b466")
 			(effects
