@@ -3724,7 +3724,7 @@
 		(uuid "7d3bdb3b-818c-4edf-a366-f0350cd7065d")
 	)
 	(hierarchical_label "Cout"
-		(shape input)
+		(shape output)
 		(at 146.05 73.66 0)
 		(effects
 			(font
