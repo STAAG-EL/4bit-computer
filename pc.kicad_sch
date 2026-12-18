@@ -4022,6 +4022,16 @@
 	)
 	(wire
 		(pts
+			(xy 196.85 67.31) (xy 196.85 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d1c8929-9a9c-4416-9118-22637a2054cd")
+	)
+	(wire
+		(pts
 			(xy 246.38 124.46) (xy 279.4 124.46)
 		)
 		(stroke
@@ -4409,6 +4419,16 @@
 			(type default)
 		)
 		(uuid "86232050-3b72-4e9a-bf96-8e7ac6107e24")
+	)
+	(wire
+		(pts
+			(xy 201.93 67.31) (xy 196.85 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "898d9f9f-867a-4f19-8b91-88e2f4f6f620")
 	)
 	(wire
 		(pts
@@ -5049,6 +5069,17 @@
 			(justify left bottom)
 		)
 		(uuid "bf82419d-c875-4d13-8eee-b000fe603f12")
+	)
+	(hierarchical_label "CLK"
+		(shape output)
+		(at 201.93 67.31 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2bc42723-930c-4c50-9ff2-be61488efbf5")
 	)
 	(hierarchical_label "PC_3"
 		(shape output)

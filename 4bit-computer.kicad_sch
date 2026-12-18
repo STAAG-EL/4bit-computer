@@ -5619,6 +5619,16 @@
 				(justify right)
 			)
 		)
+		(pin "CLK" output
+			(at 76.2 25.4 90)
+			(uuid "504968bd-7722-48c4-9bdb-0280bec943d3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(instances
 			(project "4bit-computer"
 				(path "/1a564276-6752-45b4-a33a-f4bcbe787514"
@@ -5861,7 +5871,7 @@
 				(justify left)
 			)
 		)
-		(pin "BUS0" input
+		(pin "BUS0" bidirectional
 			(at 152.4 34.29 180)
 			(uuid "2519aca2-41e6-4b4f-a8fa-f6f960879b3a")
 			(effects
@@ -5871,7 +5881,7 @@
 				(justify left)
 			)
 		)
-		(pin "BUS1" input
+		(pin "BUS1" bidirectional
 			(at 152.4 36.83 180)
 			(uuid "fed4e21f-1d7c-4b12-86fd-c3da198e72da")
 			(effects
@@ -5881,7 +5891,7 @@
 				(justify left)
 			)
 		)
-		(pin "BUS2" input
+		(pin "BUS2" bidirectional
 			(at 152.4 39.37 180)
 			(uuid "2dbdb585-d751-403c-a88e-e28e8e183101")
 			(effects
@@ -5891,7 +5901,7 @@
 				(justify left)
 			)
 		)
-		(pin "BUS3" input
+		(pin "BUS3" bidirectional
 			(at 152.4 41.91 180)
 			(uuid "01c824e5-9184-4c84-b381-1ebc888291bf")
 			(effects
